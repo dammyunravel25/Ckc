@@ -1,0 +1,89 @@
+header {
+    background-color: grey;
+    display: flex;
+    height: 9vh;
+    justify-content: space-between;
+}
+header img{
+    margin: 2px 0px 5px 7px;
+    height: 10vh;
+    width: 8vw;
+}
+header p{
+    font-size: 23px;
+    margin: 14px 0px 0px 0px;
+}
+
+nav {
+    margin: 14px 5px 7px 0px;
+}
+
+nav a {
+    font-size: 23px;
+    margin-right: 20px;
+    color: #000;
+    text-decoration: none;
+}
+
+nav a:hover{
+    color: blue;
+    text-decoration: underline;
+}
+
+
+#home a {
+    text-decoration: none;
+    border: 2px solid #000;
+    border-radius: 5px;
+    margin: 20px 0px 10px 0px;
+    padding: 3px;
+    color: #000;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+#testimonies{
+     margin-top: 50px;
+    text-align: center;
+    height: 60vh; 
+    margin-bottom: 50px;
+    padding-top: 20px;
+    padding-bottom: 30px;
+    /* background-color: seagreen; */
+}
+
+
+.Test-container img {
+    width: 280px;
+    height: 280px;
+    border: 2px;
+    border-radius: 50px;
+    size: 10px;
+}
+
+
+.Test-container {
+    display: flex;
+    font-size: 20px;
+    justify-content: space-around;
+}
+
+.Test-container div p {
+    margin-top: 30px;
+    margin-left: 50px;
+    text-align: left;
+    line-height: 30px;
+}
+
+
+#testimonies h2 {
+    font-size: 40px;
+    margin: 20px 0px 0px 0px;
+}
+
+#testimonies hr {
+    width: 50%;
+    margin: auto;
+    margin-bottom: 5px;
+
+}

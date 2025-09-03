@@ -1,0 +1,397 @@
+*{
+   margin: 0;
+   padding: 0;
+    
+}
+
+header {
+    background-color: grey;
+    display: flex;
+    height: 9vh;
+    justify-content: space-between;
+}
+
+header img {
+    margin: 2px 0px 5px 7px;
+    height: 8vh;
+    width: 6vw;
+}
+
+header p {
+    font-size: 23px;
+    margin: 14px 0px 0px 0px;
+}
+
+nav {
+    margin: 14px 5px 7px 0px;
+}
+
+nav a {
+    font-size: 23px;
+    margin-right: 20px;
+    color: #000;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: blue;
+    text-decoration: underline;
+}
+
+
+#home a {
+    text-decoration: none;
+    border: 2px solid #000;
+    border-radius: 5px;
+    margin: 20px 0px 10px 0px;
+    padding: 3px;
+    color: #000;
+    background-color: #ffffff;
+    text-align: center;
+    font-size: 30px;
+}
+
+#home a:hover {
+    color: blue;
+    background-color: #000;
+}
+
+/* Banner */
+#home {
+    background-image: url(../images/banner.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 95vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    flex-direction: column;
+    text-align: center;
+}
+
+#home h5 {
+    font-size: 30px;
+}
+
+#home h3 {
+    font-size: 90px;
+}
+
+#home p {
+    font-size: 20px;
+}
+
+
+
+
+#about {
+    text-align: center;
+    display: flex;
+    padding: 10px;
+    height: 100vh;
+}
+
+/* 
+#about div{
+     line-height: 50px;
+} */
+
+.name p {
+    font-size: 15px;
+}
+
+#about img {
+    width: 25vw;
+    height: 70vh;
+    border: 2px;
+    border-radius: 5px;
+    margin-left: 10px;
+    margin-top: 50px;
+    margin-right: 20px;
+}
+
+#about h5 {
+    margin-bottom: 60px;
+    font-size: 50px;
+}
+
+#about h4 {
+    font-size: 55px;
+    margin-bottom: 60px;
+}
+
+.text p {
+    font-size: 25px;
+    margin-bottom: 5px;
+    line-height: 40px;
+}
+
+#about a {
+    text-decoration: none;
+    border: 2px solid blue;
+    border-radius: 5px;
+    margin: 10px 0px 10px 0px;
+    padding: 3px;
+    color: #000;
+    font-size: 30px;
+
+}
+
+
+
+
+#Upcoming {
+    text-align: center;
+    padding: 10px;
+    font-size: 20px;
+    line-height: 20px;
+    margin-top: 50px;
+    background-color: darkgray;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+#Upcoming hr {
+    width: 50%;
+    margin: auto;
+    margin-bottom: 40px;
+    margin-top: 20px;
+    ;
+
+
+}
+
+#Upcoming h2 {
+    font-size: 50px;
+}
+
+.event-container {
+    display: flex;
+}
+
+.event-container img {
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+.event-container div {
+    width: 30vw;
+    margin: 30px;
+}
+
+#Upcoming a {
+    text-decoration: none;
+    border: 2px solid black;
+    border-radius: 10px;
+    margin: 20px 0px 10px 0px;
+    padding: 3px;
+    color: #000;
+    background-color: #ffffff;
+}
+
+#testimonies {
+    margin-top: 50px;
+    text-align: center;
+    height: 60vh;
+    background-color: darkslategray;
+    margin-bottom: 50px;
+    padding-top: 20px;
+    padding-bottom: 30px;
+}
+
+.Test-container {
+    display: flex;
+}
+
+#testimonies h3 {
+    margin-left: 2px;
+    font-size: 30px;
+    width: 65vw;
+    margin-top: 10px;
+}
+
+#testimonies h2 {
+    font-size: 40px;
+    margin: 20px 0px 0px 0px;
+}
+
+#testimonies hr {
+    width: 50%;
+    margin: auto;
+    margin-bottom: 5px;
+
+}
+
+
+.Test-container img {
+    width: 280px;
+    height: 280px;
+    border: 2px;
+    border-radius: 200px;
+    size: 10px;
+
+}
+
+#testimonies a {
+    text-decoration: none;
+    border: 2px solid black;
+    border-radius: 5px;
+    margin: 10px 0px 10px 0px;
+    padding: 3px;
+    color: #000;
+    font-size: 25px;
+    background-color: #ffffff;
+}
+
+#testimonies a:hover {
+    color: blue;
+    background-color: #000;
+}
+
+.Test-container {
+    display: flex;
+    font-size: 20px;
+    justify-content: space-around;
+}
+
+.Test-container div p {
+    margin-top: 30px;
+    margin-left: 50px;
+    text-align: left;
+    line-height: 30px;
+}
+
+#discoveries {
+    text-align: center;
+    /* padding: 10px; */
+    font-size: 20px;
+    margin: auto;
+    margin-bottom: 40px;
+    /* padding-top: 50px; */
+    border: 5px;
+    background-color: seagreen;
+ }
+
+ #discoveries h1{
+    font-size: 55px;
+ }
+
+ #dicoveries hr{
+     width: 50%;
+    margin: auto;
+    margin-bottom: 5px;
+
+ }
+
+#discoveries .title{
+    background-image: url(../images/discoverie.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-bottom: 50px;
+    margin-bottom: 30px;
+
+ } 
+
+
+
+
+.hello{
+    width: 70vw;
+    height: 45vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: auto;
+    /* margin-bottom: 70px; */
+    /* margin-top: 50px; */
+}
+
+/* #discoveries .hello{
+    display: flex;
+    justify-content: space-around
+} */
+
+#discoveries a{
+text-decoration: none;
+    border: 2px solid #000;
+    border-radius: 5px;
+    margin: 20px 0px 10px 0px;
+    padding: 3px;
+    color: #000;
+    background-color: seagreen;
+    text-align: center;
+    font-size: 20px;
+}
+
+.hello div{
+    border: 1px solid black;
+    padding: 3px !important;
+    /* background-color: red; */
+    height: 250px;
+    width: 200px;
+    border-radius: 10px;
+}
+   
+ 
+.hello div img{
+    height: 50px;
+}
+
+
+#contact-us {
+    text-align: center;
+    padding: 10px;
+    font-size: 20px;
+    margin: auto;
+    margin-bottom: 40px;
+    font-weight: bold;
+
+}
+
+#contact-us h2 {
+    font-size: 50px;
+}
+
+#contact-us .container {
+    display: flex;
+    justify-content: space-around;
+    /* width: 15vw; */
+
+}
+
+#contact-us .container .img-size {
+    height: 70px;
+}
+
+.container .third-section div {
+    display: flex;
+    width: 15vw;
+    margin-bottom: 20px;
+    align-items: center;
+}
+
+.container .third-section div img {
+    width: 30px;
+    height: 30px;
+    margin-right: 5px;
+}
+
+
+.first-container {
+    background-image: url(../images/contact-us.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    /* width: 100vw; */
+    height: 45vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* margin: auto; */
+    margin-bottom: 70px;
+}
